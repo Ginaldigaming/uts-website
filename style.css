@@ -1,0 +1,316 @@
+/* RESET & FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa; 
+}
+
+/* UTILITAS & TOMBOL */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 50px; 
+    margin-top: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    text-decoration: none; /* Penting untuk tautan tombol */
+}
+
+.primary-btn {
+    background: #007bff; /* Biru utama */
+    color: #fff;
+}
+
+.primary-btn:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* KODE BARU UNTUK TOMBOL OUTLINE PADA BAGIAN KONTAK */
+.outline-btn {
+    background: transparent; 
+    color: #fff; /* Teks putih */
+    border: 2px solid #fff; /* Border putih */
+    margin-left: 15px; /* Tambahkan margin agar terpisah dari tombol utama */
+}
+
+.outline-btn:hover {
+    background: #fff;
+    color: #343a40; /* Balikkan warna saat di-hover */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #212529;
+}
+
+section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+section:nth-child(odd) { 
+    background-color: #ffffff;
+}
+section:nth-child(even) {
+    background-color: #f1f3f5;
+}
+
+
+/* 1. NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: #fff;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #333;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 30px;
+}
+
+.navbar ul li a {
+    font-weight: 500;
+    color: #555;
+    transition: color 0.3s, border-bottom 0.3s;
+    padding-bottom: 5px;
+}
+
+.navbar ul li a:hover {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+}
+
+/* 2. HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('hero-bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 120px 5%;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid rgba(255,255,255,0.2); 
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero h2 {
+    font-size: 1.8em;
+    font-weight: 300;
+    margin-bottom: 25px;
+    color: #e9ecef;
+}
+
+.hero p {
+    font-size: 1.1em;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* 3. ABOUT SECTION (TENTANG) & SKILLS */
+.about-content {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    text-align: left;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #495057;
+}
+
+.about h3 {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #007bff;
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skill-item {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 0.9em;
+    transition: background-color 0.3s, color 0.3s;
+    border: 1px solid #dee2e6;
+}
+
+.skill-item:hover {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}
+
+/* 4. PORTFOLIO SECTION */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    margin: 15px 15px 5px;
+    color: #007bff;
+    font-size: 1.4em;
+}
+
+.project-card p {
+    padding: 0 15px 15px;
+    font-size: 0.95em;
+    color: #666;
+}
+
+.project-card a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    color: #007bff;
+    font-weight: 600;
+    border-top: 1px solid #eee;
+}
+
+/* 5. CONTACT SECTION (PERBAIKAN VISIBILITAS) */
+.contact {
+    background-color: #343a40; 
+    color: #4c80bb; /* Teks default harus putih */
+    padding: 100px 5%;
+}
+
+.contact h2 {
+    color: #000000;
+}
+
+.contact p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    color: #000000; /* Pastikan paragraf putih */
+}
+
+.contact-links {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* 6. FOOTER */
+footer {
+    background-color: #212529;
+    color: #adb5bd;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* MEDIA QUERIES (RESPONSIVITAS) */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5em; }
+    h2 { font-size: 2em; }
+    
+    .navbar {
+        flex-direction: column;
+    }
+    .navbar nav ul {
+        margin-top: 10px;
+    }
+    .navbar ul li {
+        margin: 0 10px;
+    }
+    
+    .contact-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .btn {
+        width: 80%;
+        margin: 10px auto;
+        display: block;
+    }
+    .outline-btn {
+        margin-left: 0;
+    }
+}
